@@ -1,0 +1,12 @@
+name: Zahnstocher
+version: '1.0'
+main: de.zahnstocher.ZahnstocherPlugin
+api-version: '26.3'
+commands:
+  zahnstocher:
+    description: Gibt dir den Zahnstocher
+    usage: /zahnstocher [Spieler]
+    permission: zahnstocher.give
+permissions:
+  zahnstocher.give:
+    default: op
